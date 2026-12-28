@@ -10,3 +10,7 @@ InfinityScreen is proprietary software by Anavan. It contains these free compone
 | [OpenSSL](https://www.openssl.org) | Apache 2.0 |
 | [windows-rs](https://github.com/microsoft/windows-rs) | MIT or Apache 2.0 |
 | [PyInstaller](https://pyinstaller.org) start program | GPL with an exception that allows use in any program |
+| [Opus](https://opus-codec.org) | [BSD](https://opus-codec.org/license/) |
+| Android: [React Native](https://reactnative.dev), [Expo](https://expo.dev), [NativeWind](https://www.nativewind.dev) | MIT |
+| Android: [AndroidX](https://developer.android.com/jetpack/androidx), [Kotlin](https://kotlinlang.org), [Material Symbols](https://fonts.google.com/icons) | Apache 2.0 |
+| Android: [Inter](https://rsms.me/inter/) | [SIL Open Font License](https://openfontlicense.org) |
